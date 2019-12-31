@@ -1,1 +1,1 @@
-<img src="https://drive.google.com/open?id=1oi8ngR8FNz0R1ZfUfTAjAFgUSlYSkQg5">
+<img src="https://drive.google.com/file/d/1oi8ngR8FNz0R1ZfUfTAjAFgUSlYSkQg5/view?usp=sharing">
